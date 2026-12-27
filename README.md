@@ -17,19 +17,24 @@ Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
 ### Neu
 
 - **Lieblingsclips markieren:** Mit dem Stern oben rechts auf einer Clip-Kachel markierst du den Clip als Favorit. Ein zweiter Klick entfernt den Stern wieder, und deine Markierung bleibt nach einem Neustart erhalten.
-- **Ton nachträglich mischen:** Beim Schneiden kannst du Discord, Mikrofon und Systemton einzeln stummschalten oder bis zu dreimal so laut machen und hörst das sofort in der Vorschau. Das klappt bei neuen Clips mit mehreren Tonquellen; ältere Clips behalten einen gemeinsamen Regler.
-- **Replay für Desktop, Spiel oder Fenster:** Der große Knopf startet jetzt Replay, und die Bildquelle wechselst du mit einem Klick. Im Spielmodus wartet Replay auf dein Spiel, meldet den Start und beginnt nach dem Minimieren wieder von vorne.
+- **Ton nachträglich mischen:** Discord, Mikrofon und Systemton liegen jetzt als eigene Spuren im Video. Beim Schneiden hat jede einen Regler: Discord stumm, Spiel lauter, und du hörst es sofort in der Vorschau. Das klappt mit neuen Aufnahmen, bei denen mindestens zwei Tonquellen an waren. Ältere Videos haben weiter einen Regler für alles.
+- **Desktop, Spiel oder Fenster:** Mit einem Klick wechselst du direkt zwischen einem ganzen Monitor, dem laufenden Spiel und einem einzelnen Fenster. Am Anfang ist „Spiel“ an, und Chronon merkt sich deine Wahl.
+- **Replay wartet auf dein Spiel:** Du kannst Replay einschalten, bevor das Spiel läuft. Sobald es startet, zeigt dir ein Popup „Spiel erkannt“, und ab da wird mitgeschnitten. Minimierst du das Spiel, wird der Puffer verworfen und beginnt von vorne, wenn du zurückkommst.
 - **Anzeige im Spiel:** Ein kleines Schild mit „Chronon“ am linken Bildrand zeigt dir, dass gerade aufgenommen wird: türkis bei Replay, rot bei einer Aufnahme. Im Video ist es nicht zu sehen, und in den Einstellungen kannst du es abschalten. Im exklusiven Vollbild kann das Spiel es verdecken.
-- **Mikrofon wählen und Spotify ausblenden:** Du kannst mitten in der Aufnahme das Mikrofon wechseln oder die Spotify-App aus dem Systemton entfernen, ohne das Spiel stummzuschalten. Fällt das gewählte Mikrofon aus, läuft die Aufnahme weiter und verbindet es wieder, sobald es da ist.
+- **Mikrofon auswählen:** Neben „Mikrofon“ steht jetzt, welches aufgenommen wird. Ein Klick zeigt alle angeschlossenen Mikrofone. Du kannst sogar mitten in der Aufnahme wechseln. Ist dein Mikrofon einmal nicht angeschlossen, läuft die Aufnahme trotzdem und nimmt es dazu, sobald es wieder da ist.
+- **Keine Musik mehr im Clip:** Mit dem Knopf „Spotify“ neben dem Systemton lässt du Spotify weg, das Spiel ist weiter zu hören. Das geht auch während der Aufnahme. Gemeint ist die Spotify-App, nicht Spotify im Browser.
+- **Lautstärke beim Schneiden:** Ein Regler macht den Clip leiser oder bis zu dreimal so laut. Du hörst es sofort in der Vorschau, und laute Stellen werden begrenzt, damit nichts kratzt.
 - **Fehler melden:** Unten in den Einstellungen und bei Fehlermeldungen erstellst du mit einem Klick einen Bericht mit PC, Encoder, Einstellungen und den letzten Fehlern. Ordner, Namen und Links sind entfernt. Verschickt wird nichts, bis du ihn selbst kopierst und einfügst.
 
 ### Verbessert
 
+- **Replay im Mittelpunkt:** Der große Knopf im Hauptfenster startet jetzt Replay. Die normale Aufnahme liegt direkt darunter neben „Clip speichern“.
 - **H.264 und H.265 können jetzt so viel wie AV1:** Programme, die du erst während der Aufnahme startest, sind mit Ton dabei. Fällt eine Tonquelle aus, läuft die Aufnahme weiter. Nach einem Absturz rettet Chronon das Video beim nächsten Start. Der Prozessor hat bei diesen Aufnahmen etwas mehr zu tun als vorher.
+- **Weniger Last auf AMD-Karten:** Bei Replay und AV1 rechnet jetzt die Grafikkarte die Farben um. Das nimmt dem Prozessor einen großen Teil der Arbeit ab.
 
 ### Behoben
 
-- **Bessere Bildqualität bei schnellen Bewegungen:** Die eingestellte Bitrate wird bei Aufnahmen und Replay-Clips nicht mehr durch eine zu hoch gemeldete Bildrate ausgebremst. Auf AMD-Karten übernimmt die GPU jetzt auch die Farbumwandlung und entlastet damit den Prozessor.
+- **Bildqualität bei schnellen Bewegungen:** Die eingestellte Bitrate wird bei Aufnahmen und Replay-Clips nicht mehr durch eine zu hoch gemeldete Bildrate ausgebremst. Das war besonders bei AMD-AV1 sichtbar.
 
 [Alle Versionen ansehen](https://github.com/nonxRated/Chronon-Public/releases)
 
