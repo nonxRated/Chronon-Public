@@ -4,16 +4,26 @@
 
 Chronon nimmt deine Spiele auf und speichert auf Tastendruck, was gerade passiert ist. Du spielst einfach weiter, der Clip liegt danach fertig in deiner Bibliothek. Dort kannst du ihn ansehen, schneiden und direkt an Discord schicken.
 
-### [⬇ Chronon 1.0.3 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
+### [⬇ Chronon 1.0.4 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
 
 Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
 
 ![Hauptfenster von Chronon mit geöffneten Einstellungen](hauptfenster.png)
 
-## Neu in Version 1.0.3
+## Neu in Version 1.0.4
 
-- Übersichtlichere GitHub-Seite
-- Neuer Name für die ZIP-Datei
+### Neu
+
+- **Details im Update-Fenster:** Ein Link führt vom Update-Fenster direkt zur ausführlichen Beschreibung der neuen Version. Im Fenster selbst stehen nur die wichtigsten Punkte.
+
+### Verbessert
+
+- **Schönere Menüs in den Einstellungen:** Sie sehen jetzt aus wie die Menüs in der Bibliothek. Ein Haken zeigt die aktuelle Auswahl.
+- **Ausführlichere Neuerungen:** Zu jeder Änderung steht jetzt dabei, was sie dir bringt. Alles ist nach Neu, Verbessert und Behoben sortiert.
+
+### Behoben
+
+- **Menüs in den Einstellungen schließen wieder:** Ein zweiter Klick auf eine Einstellung klappt ihr Menü zu. Vorher flackerte es kurz und ging sofort wieder auf.
 
 [Alle Versionen ansehen](https://github.com/nonxRated/Chronon-Public/releases)
 
