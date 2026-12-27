@@ -10,7 +10,7 @@ Chronon nimmt deine Spiele auf und speichert auf Tastendruck, was gerade passier
 
 Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
 
-![Hauptfenster von Chronon mit geöffneten Einstellungen](hauptfenster.png)
+![Hauptfenster von Chronon mit geöffneten Einstellungen](https://raw.githubusercontent.com/nonxRated/Chronon-Public/ba63027438bed4581eea926edfc7f647faabf187/hauptfenster.png)
 
 ## Neu in Version 1.0.8
 
