@@ -4,26 +4,25 @@
 
 Chronon nimmt deine Spiele auf und speichert auf Tastendruck, was gerade passiert ist. Du spielst einfach weiter, der Clip liegt danach fertig in deiner Bibliothek. Dort kannst du ihn ansehen, schneiden und direkt an Discord schicken.
 
-### [⬇ Chronon 1.0.4 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
+### [⬇ Chronon 1.0.5 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
 
 Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
 
 ![Hauptfenster von Chronon mit geöffneten Einstellungen](hauptfenster.png)
 
-## Neu in Version 1.0.4
+## Neu in Version 1.0.5
 
 ### Neu
 
-- **Details im Update-Fenster:** Ein Link führt vom Update-Fenster direkt zur ausführlichen Beschreibung der neuen Version. Im Fenster selbst stehen nur die wichtigsten Punkte.
+- **Richtet sich selbst ein:** Beim ersten Start prüft Chronon in wenigen Sekunden deinen PC und stellt Encoder, Auflösung, Framerate und Bitrate passend ein. Eine Übersicht zeigt das Ergebnis. Nutzt du Chronon schon, findest du die Prüfung in den Einstellungen unter „Automatisch einstellen“.
+- **NVIDIA und Intel:** Replay und AV1 laufen jetzt auch dort über die Grafikkarte statt über den Prozessor. Bei AV1 geht das ab RTX 40 und Intel Arc. Klappt es bei dir nicht, melde dich bitte auf GitHub.
+- **Replay mit H.264 und H.265:** Bisher ging Replay nur mit AV1. Jetzt läuft es mit allen drei Encodern. Damit geht es auch auf älteren Grafikkarten flüssig.
+- **CPU oder GPU wählen:** In den Einstellungen legst du mit „Kodieren auf“ fest, ob die Grafikkarte oder der Prozessor aufnimmt. Das geht mit AV1, H.264 und H.265. Zum Spielen ist GPU meist die bessere Wahl.
+- **Encoder immer im Blick:** Unter der Zeit steht jetzt bei jeder Aufnahme, womit sie läuft, zum Beispiel „H.264 · GPU (AMD)“ oder „AV1 · CPU“. Bisher ging das nur bei AV1. Steht dort CPU, rechnet der Prozessor, und Spiele können langsamer werden.
 
 ### Verbessert
 
-- **Schönere Menüs in den Einstellungen:** Sie sehen jetzt aus wie die Menüs in der Bibliothek. Ein Haken zeigt die aktuelle Auswahl.
-- **Ausführlichere Neuerungen:** Zu jeder Änderung steht jetzt dabei, was sie dir bringt. Alles ist nach Neu, Verbessert und Behoben sortiert.
-
-### Behoben
-
-- **Menüs in den Einstellungen schließen wieder:** Ein zweiter Klick auf eine Einstellung klappt ihr Menü zu. Vorher flackerte es kurz und ging sofort wieder auf.
+- **AV1 ohne passende Grafikkarte:** Der Prozessor verteilt die Arbeit jetzt besser auf seine Kerne und schafft dadurch deutlich mehr Bilder pro Sekunde.
 
 [Alle Versionen ansehen](https://github.com/nonxRated/Chronon-Public/releases)
 
@@ -59,12 +58,15 @@ Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
 
 Du brauchst **Windows 11 (64 Bit)**. Was geht, hängt von der Grafikkarte ab:
 
-| Grafikkarte | Normale Aufnahme | Replay | Encoder in den Einstellungen |
-|---|---|---|---|
-| AMD Radeon ab RX 7000 | ✅ | ✅ | AV1 |
-| NVIDIA, Intel und ältere AMD-Karten | ✅ | ❌ noch nicht | H.264 |
+| Grafikkarte | Aufnahme und Replay | Passender Encoder |
+|---|---|---|
+| NVIDIA ab RTX 40, AMD Radeon ab RX 7000, Intel Arc | ✅ | AV1 |
+| Ältere Karten von NVIDIA, AMD und Intel | ✅ | H.264 |
+| Ohne passende Grafikkarte | ⚠️ der Prozessor nimmt auf | H.264 |
 
-AV1 startet zwar auch auf anderen Karten, dann rechnet aber der Prozessor. Zum Spielen ist das zu langsam.
+Beim ersten Start prüft Chronon deinen PC und stellt alles passend ein. Wiederholen kannst du das in den Einstellungen mit **Automatisch einstellen**, zum Beispiel nach dem Einbau einer neuen Grafikkarte. NVIDIA und Intel sind neu dabei und noch wenig getestet. Bei Problemen hilft oft ein aktueller Grafiktreiber.
+
+Womit gerade aufgenommen wird, steht während der Aufnahme unter der Zeit: **GPU** ist die Grafikkarte, **CPU** der Prozessor.
 
 ## Installieren
 
@@ -83,7 +85,7 @@ FFmpeg und .NET sind schon dabei. Für den Desktop legst du am besten eine Verkn
 4. Klicke auf **Replay starten** und spiele.
 5. Drücke nach einer guten Szene deine Taste. Das war's, der Puffer läuft weiter.
 
-> **Tipp:** Mit **Automatisch starten** in den Einstellungen läuft Chronon ab der nächsten Anmeldung im Hintergrund, und Replay ist sofort an. Du findest es dann als Symbol neben der Uhr. Beenden kannst du es dort per Rechtsklick. Replay startet dabei nur mit einer Radeon ab RX 7000.
+> **Tipp:** Mit **Automatisch starten** in den Einstellungen läuft Chronon ab der nächsten Anmeldung im Hintergrund, und Replay ist sofort an. Du findest es dann als Symbol neben der Uhr. Beenden kannst du es dort per Rechtsklick. Replay startet dabei nur, wenn deine Grafikkarte den eingestellten Encoder kann oder du **Kodieren auf** selbst auf CPU gestellt hast.
 
 ## Clips ansehen, schneiden und teilen
 
@@ -123,6 +125,7 @@ Gib die Webhook-URL nicht weiter. Wer sie kennt, kann in den Channel schreiben. 
 | Framerate | Bilder pro Sekunde | 60 FPS |
 | Bitrate | Mehr sieht besser aus, macht die Datei aber größer | 30 Mbit/s |
 | Encoder | AV1, H.264 oder H.265, siehe [Grafikkarte](#läuft-es-auf-meinem-pc) | AV1 |
+| Kodieren auf | GPU ist die Grafikkarte, CPU der Prozessor. Kann die Grafikkarte den Encoder nicht, übernimmt der Prozessor | GPU |
 | Länge eines Clips | So weit reicht Replay zurück | 1 Minute |
 | Hotkey | Taste für „Clip speichern“. Buchstaben und Zahlen nur mit Strg oder Alt | nicht belegt |
 | Automatisch starten | Mit Windows im Hintergrund starten | aus |
@@ -156,7 +159,7 @@ Meist fehlt die Visual-C++-Laufzeit von Microsoft. [Hier herunterladen](https://
 <details>
 <summary><b>Das Video ruckelt oder das Spiel wird langsam</b></summary>
 
-Ohne Radeon ab RX 7000 muss der Encoder auf **H.264** stehen. Sonst hilft es, Bitrate, Framerate oder Auflösung zu senken.
+Klicke in den Einstellungen auf **Automatisch einstellen**. Steht bei der Aufnahme danach trotzdem **CPU** unter der Zeit, aktualisiere den Grafiktreiber. Sonst hilft es, Bitrate, Framerate oder Auflösung zu senken.
 </details>
 
 <details>
