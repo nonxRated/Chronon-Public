@@ -6,35 +6,29 @@
 
 Chronon nimmt deine Spiele auf und speichert auf Tastendruck, was gerade passiert ist. Du spielst einfach weiter, der Clip liegt danach fertig in deiner Bibliothek. Dort kannst du ihn ansehen, schneiden und direkt an Discord schicken.
 
-### [⬇ Chronon 1.0.7 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
+### [⬇ Chronon 1.0.8 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
 
 Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
 
 ![Hauptfenster von Chronon mit geöffneten Einstellungen](hauptfenster.png)
 
-## Neu in Version 1.0.7
+## Neu in Version 1.0.8
 
 ### Neu
 
-- **Lieblingsclips markieren:** Mit dem Stern oben rechts auf einer Clip-Kachel markierst du den Clip als Favorit. Ein zweiter Klick entfernt den Stern wieder, und deine Markierung bleibt nach einem Neustart erhalten.
-- **Ton nachträglich mischen:** Discord, Mikrofon und Systemton liegen jetzt als eigene Spuren im Video. Beim Schneiden hat jede einen Regler: Discord stumm, Spiel lauter, und du hörst es sofort in der Vorschau. Das klappt mit neuen Aufnahmen, bei denen mindestens zwei Tonquellen an waren. Ältere Videos haben weiter einen Regler für alles.
-- **Desktop, Spiel oder Fenster:** Mit einem Klick wechselst du direkt zwischen einem ganzen Monitor, dem laufenden Spiel und einem einzelnen Fenster. Am Anfang ist „Spiel“ an, und Chronon merkt sich deine Wahl.
-- **Replay wartet auf dein Spiel:** Du kannst Replay einschalten, bevor das Spiel läuft. Sobald es startet, zeigt dir ein Popup „Spiel erkannt“, und ab da wird mitgeschnitten. Minimierst du das Spiel, wird der Puffer verworfen und beginnt von vorne, wenn du zurückkommst.
-- **Anzeige im Spiel:** Ein kleines Schild mit „Chronon“ am linken Bildrand zeigt dir, dass gerade aufgenommen wird: türkis bei Replay, rot bei einer Aufnahme. Im Video ist es nicht zu sehen, und in den Einstellungen kannst du es abschalten. Im exklusiven Vollbild kann das Spiel es verdecken.
-- **Mikrofon auswählen:** Neben „Mikrofon“ steht jetzt, welches aufgenommen wird. Ein Klick zeigt alle angeschlossenen Mikrofone. Du kannst sogar mitten in der Aufnahme wechseln. Ist dein Mikrofon einmal nicht angeschlossen, läuft die Aufnahme trotzdem und nimmt es dazu, sobald es wieder da ist.
-- **Keine Musik mehr im Clip:** Mit dem Knopf „Spotify“ neben dem Systemton lässt du Spotify weg, das Spiel ist weiter zu hören. Das geht auch während der Aufnahme. Gemeint ist die Spotify-App, nicht Spotify im Browser.
-- **Lautstärke beim Schneiden:** Ein Regler macht den Clip leiser oder bis zu dreimal so laut. Du hörst es sofort in der Vorschau, und laute Stellen werden begrenzt, damit nichts kratzt.
-- **Fehler melden:** Unten in den Einstellungen und bei Fehlermeldungen erstellst du mit einem Klick einen Bericht mit PC, Encoder, Einstellungen und den letzten Fehlern. Ordner, Namen und Links sind entfernt. Verschickt wird nichts, bis du ihn selbst kopierst und einfügst.
+- **Changelog in den Einstellungen:** Lies die vollständigen Änderungen aller Versionen direkt in Chronon, auch ohne Internet. „Fehler melden“ findest du jetzt unten rechts im Hauptfenster.
+- **Über 10.000 Spiele mehr erkannt:** Chronon bringt jetzt eine eigene Spieleliste mit. Damit erkennt der Spielmodus auch Spiele, die nicht über Steam laufen, zum Beispiel VALORANT, League of Legends, Fortnite und Overwatch. Fehlt deins trotzdem, wählst du es mit „Fenster“ aus.
+- **Nach Favoriten sortieren:** In der Bibliothek stellst du oben „Favoriten zuerst“ oder „Nur Favoriten“ ein. „Favoriten zuerst“ merkt sich Chronon.
 
 ### Verbessert
 
-- **Replay im Mittelpunkt:** Der große Knopf im Hauptfenster startet jetzt Replay. Die normale Aufnahme liegt direkt darunter neben „Clip speichern“.
-- **H.264 und H.265 können jetzt so viel wie AV1:** Programme, die du erst während der Aufnahme startest, sind mit Ton dabei. Fällt eine Tonquelle aus, läuft die Aufnahme weiter. Nach einem Absturz rettet Chronon das Video beim nächsten Start. Der Prozessor hat bei diesen Aufnahmen etwas mehr zu tun als vorher.
-- **Weniger Last auf AMD-Karten:** Bei Replay und AV1 rechnet jetzt die Grafikkarte die Farben um. Das nimmt dem Prozessor einen großen Teil der Arbeit ab.
+- **Alle Neuerungen im Update-Fenster:** Du siehst alle Changelog-Einträge mit Überschriften und vollständigen Beschreibungen wie auf GitHub. Bei einer langen Liste kannst du bis zum letzten Eintrag scrollen.
+- **Favoriten sind besser geschützt:** Beim Löschen eines Favoriten fragt Chronon ein zweites Mal nach, auch wenn er in einer Auswahl aus mehreren Clips steckt.
+- **Neuer Stern:** Das Symbol für Favoriten passt jetzt zum Rest von Chronon.
 
 ### Behoben
 
-- **Bildqualität bei schnellen Bewegungen:** Die eingestellte Bitrate wird bei Aufnahmen und Replay-Clips nicht mehr durch eine zu hoch gemeldete Bildrate ausgebremst. Das war besonders bei AMD-AV1 sichtbar.
+- **Roblox wird als Spiel erkannt:** Der eigenständige Roblox-Spielclient wird im Spielmodus auch ohne Eintrag in der Windows-Spieleliste erkannt.
 
 [Alle Versionen ansehen](https://github.com/nonxRated/Chronon-Public/releases)
 
@@ -57,12 +51,12 @@ Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
 **Aufnehmen**
 - **Replay:** Chronon merkt sich ständig die letzten 30 Sekunden bis 5 Minuten. Ein Tastendruck macht daraus einen Clip.
 - **Normale Aufnahme:** Starten, spielen, stoppen. Die Länge ist nur durch deinen Speicherplatz begrenzt.
-- **Desktop, Spiel oder Fenster:** Du bestimmst, was im Video landet. Bei **Spiel** erkennt Chronon dein Spiel von selbst, zeigt dir „Spiel erkannt“ und nimmt nie deinen Bildschirm auf. **Desktop** nimmt einen ganzen Monitor auf, **Fenster** ein einzelnes Programm.
+- **Desktop, Spiel oder Fenster:** Du bestimmst, was im Video landet. Bei **Spiel** erkennt Chronon dein Spiel von selbst, egal ob von Steam, Epic, Riot oder Battle.net, zeigt dir „Spiel erkannt“ und nimmt nie deinen Bildschirm auf. **Desktop** nimmt einen ganzen Monitor auf, **Fenster** ein einzelnes Programm.
 - **Ton nach Wahl:** Discord, Mikrofon und Systemton lassen sich einzeln einschalten und von 0 bis 200 % regeln, auch während der Aufnahme. Du wählst dein Mikrofon aus und kannst Spotify weglassen, damit keine Musik im Clip landet.
 - **Kurze Meldungen im Spiel:** Ein Popup zeigt, dass der Clip gespeichert ist. In der Aufnahme ist es nicht zu sehen.
 
 **Verwalten und teilen**
-- **Bibliothek:** Alle Clips nach Tagen sortiert, mit Vorschaubild, Suche und Filter nach Spiel.
+- **Bibliothek:** Alle Clips nach Tagen sortiert, mit Vorschaubild, Suche und Filter nach Spiel. Deine besten markierst du mit einem Stern.
 - **Schneiden:** Anfang und Ende ziehen, Discord, Mikrofon und Systemton einzeln lauter oder leiser stellen, speichern. Das Original bleibt erhalten.
 - **An Discord senden:** Clips mit einem Klick in einen Channel posten. Zu große Clips verkleinert Chronon vorher selbst.
 
@@ -104,7 +98,7 @@ Lieber alles am Stück? Klicke auf **Aufnahme starten** oder lege dafür einen e
 
 ## Clips ansehen, schneiden und teilen
 
-Klicke im Hauptfenster auf **Bibliothek**. Ein Klick auf einen Clip spielt ihn ab, ein Rechtsklick oder `⋯` zeigt alles, was du damit machen kannst. Mit dem Kreis oben links am Clip wählst du mehrere aus, um sie zusammen zu kopieren oder zu löschen.
+Klicke im Hauptfenster auf **Bibliothek**. Ein Klick auf einen Clip spielt ihn ab, ein Rechtsklick oder `⋯` zeigt alles, was du damit machen kannst. Mit dem Kreis oben links am Clip wählst du mehrere aus, um sie zusammen zu kopieren oder zu löschen. Der Stern oben rechts markiert einen Clip als Favorit. Oben in der Bibliothek zeigst du Favoriten zuerst oder nur sie an, und beim Löschen fragt Chronon bei ihnen zweimal nach.
 
 - **Umbenennen:** Im Player auf den Titel klicken.
 - **Schneiden:** Im Player auf „Schneiden“ klicken, Anfang und Ende ziehen und speichern. Für Discord, Mikrofon und Systemton gibt es je einen Regler, von stumm bis dreimal so laut. Dafür müssen bei der Aufnahme mindestens zwei davon an gewesen sein, sonst gibt es einen Regler für alles. „Schnell“ geht sofort und ohne Qualitätsverlust beim Bild, der Clip kann aber etwas früher beginnen.
@@ -215,7 +209,7 @@ Dann fehlt die [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com
 Lade die neueste Version oben herunter, beende Chronon und entpacke das ZIP über den alten Ordner. Einstellungen und Videos bleiben erhalten.
 </details>
 
-Etwas anderes geht nicht? Klicke ganz unten in den Einstellungen auf **Fehler melden**, beschreibe kurz, was passiert ist, und klicke auf **Auf GitHub melden**. Der Bericht ist dann kopiert, du musst ihn nur noch einfügen. Startet Chronon gar nicht, [schreib ein Issue](https://github.com/nonxRated/Chronon-Public/issues) mit deiner Chronon-Version und deiner Grafikkarte.
+Etwas anderes geht nicht? Klicke unten rechts im Hauptfenster auf **Fehler melden**, beschreibe kurz, was passiert ist, und klicke auf **Auf GitHub melden**. Der Bericht ist dann kopiert, du musst ihn nur noch einfügen. Startet Chronon gar nicht, [schreib ein Issue](https://github.com/nonxRated/Chronon-Public/issues) mit deiner Chronon-Version und deiner Grafikkarte.
 
 ## Chronon entfernen
 
