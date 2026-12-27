@@ -1,28 +1,34 @@
+<img src="logo.png" alt="Logo von Chronon" width="160">
+
 # Chronon - Gaming Capture & Replay
 
 **Chronon - Capture the moment.**
 
 Chronon nimmt deine Spiele auf und speichert auf Tastendruck, was gerade passiert ist. Du spielst einfach weiter, der Clip liegt danach fertig in deiner Bibliothek. Dort kannst du ihn ansehen, schneiden und direkt an Discord schicken.
 
-### [⬇ Chronon 1.0.5 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
+### [⬇ Chronon 1.0.6 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
 
 Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
 
 ![Hauptfenster von Chronon mit geöffneten Einstellungen](hauptfenster.png)
 
-## Neu in Version 1.0.5
+## Neu in Version 1.0.6
 
 ### Neu
 
-- **Richtet sich selbst ein:** Beim ersten Start prüft Chronon in wenigen Sekunden deinen PC und stellt Encoder, Auflösung, Framerate und Bitrate passend ein. Eine Übersicht zeigt das Ergebnis. Nutzt du Chronon schon, findest du die Prüfung in den Einstellungen unter „Automatisch einstellen“.
-- **NVIDIA und Intel:** Replay und AV1 laufen jetzt auch dort über die Grafikkarte statt über den Prozessor. Bei AV1 geht das ab RTX 40 und Intel Arc. Klappt es bei dir nicht, melde dich bitte auf GitHub.
-- **Replay mit H.264 und H.265:** Bisher ging Replay nur mit AV1. Jetzt läuft es mit allen drei Encodern. Damit geht es auch auf älteren Grafikkarten flüssig.
-- **CPU oder GPU wählen:** In den Einstellungen legst du mit „Kodieren auf“ fest, ob die Grafikkarte oder der Prozessor aufnimmt. Das geht mit AV1, H.264 und H.265. Zum Spielen ist GPU meist die bessere Wahl.
-- **Encoder immer im Blick:** Unter der Zeit steht jetzt bei jeder Aufnahme, womit sie läuft, zum Beispiel „H.264 · GPU (AMD)“ oder „AV1 · CPU“. Bisher ging das nur bei AV1. Steht dort CPU, rechnet der Prozessor, und Spiele können langsamer werden.
+- **Quick Setup:** Beim ersten Öffnen legst du in zwei Schritten Hotkeys, Speicherort und Aufnahmequalität fest. Der Systemtest schlägt dir passende Werte vor. Nutzt du Chronon schon, siehst du es nach dem Update einmal, und deine Einstellungen bleiben, solange du nichts änderst.
+- **Hotkey für normale Aufnahmen:** Eine Taste startet und stoppt die Aufnahme, auch mitten im Spiel. Ein Popup zeigt dir, ob sie läuft. Festlegen kannst du sie im Quick Setup oder in den Einstellungen, am Anfang ist sie frei.
+- **Mehrere Clips auswählen:** Klicke in der Bibliothek auf den Kreis oben links am Clip, um mehrere zu markieren und zusammen zu kopieren oder zu löschen. Der Kreis neben einem Tag wählt alle Clips dieses Tages aus. Mit Umschalt+Klick markierst du einen ganzen Bereich, mit Strg+A alles.
+- **Bibliothek nach Tagen sortiert:** Deine Clips stehen jetzt unter „Heute“, „Gestern“ und dem Wochentag. Daneben siehst du, was du gespielt hast. Was älter als eine Woche ist, wird nach Monaten geordnet.
 
 ### Verbessert
 
-- **AV1 ohne passende Grafikkarte:** Der Prozessor verteilt die Arbeit jetzt besser auf seine Kerne und schafft dadurch deutlich mehr Bilder pro Sekunde.
+- **Einstellungen klappen mittig auf:** Das Fenster wächst jetzt zu beiden Seiten gleich weit, wie bei der Bibliothek. Vorher ging es nur nach rechts.
+- **Neues Logo und neue Farbe:** Chronon hat ein eigenes Zeichen bekommen. Du siehst es am Programm, in der Taskleiste und im Infobereich. Schalter, Regler und Knöpfe sind jetzt passend dazu türkis statt blau.
+
+### Behoben
+
+- **Bibliothek bleibt nicht mehr leer:** FPS-Anzeigen wie RivaTuner (MSI Afterburner) konnten die Bibliothek zum Absturz bringen, zum Beispiel beim Wechseln mit Alt+Tab. Chronon lädt sie jetzt von selbst neu.
 
 [Alle Versionen ansehen](https://github.com/nonxRated/Chronon-Public/releases)
 
@@ -50,7 +56,7 @@ Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
 - **Kurze Meldungen im Spiel:** Ein Popup zeigt, dass der Clip gespeichert ist. In der Aufnahme ist es nicht zu sehen.
 
 **Verwalten und teilen**
-- **Bibliothek:** Alle Clips mit Vorschaubild, Suche und Filter nach Spiel.
+- **Bibliothek:** Alle Clips nach Tagen sortiert, mit Vorschaubild, Suche und Filter nach Spiel.
 - **Schneiden:** Anfang und Ende ziehen, speichern. Das Original bleibt erhalten.
 - **An Discord senden:** Clips mit einem Klick in einen Channel posten. Zu große Clips verkleinert Chronon vorher selbst.
 
@@ -64,7 +70,7 @@ Du brauchst **Windows 11 (64 Bit)**. Was geht, hängt von der Grafikkarte ab:
 | Ältere Karten von NVIDIA, AMD und Intel | ✅ | H.264 |
 | Ohne passende Grafikkarte | ⚠️ der Prozessor nimmt auf | H.264 |
 
-Beim ersten Start prüft Chronon deinen PC und stellt alles passend ein. Wiederholen kannst du das in den Einstellungen mit **Automatisch einstellen**, zum Beispiel nach dem Einbau einer neuen Grafikkarte. NVIDIA und Intel sind neu dabei und noch wenig getestet. Bei Problemen hilft oft ein aktueller Grafiktreiber.
+Beim ersten Start testet das Quick Setup deinen PC und stellt alles passend ein. Wiederholen kannst du das in den Einstellungen mit **Automatisch einstellen**, zum Beispiel nach dem Einbau einer neuen Grafikkarte. Intel ist neu dabei und noch nicht getestet. Bei Problemen hilft oft ein aktueller Grafiktreiber.
 
 Womit gerade aufgenommen wird, steht während der Aufnahme unter der Zeit: **GPU** ist die Grafikkarte, **CPU** der Prozessor.
 
@@ -79,17 +85,19 @@ FFmpeg und .NET sind schon dabei. Für den Desktop legst du am besten eine Verkn
 
 ## Den ersten Clip speichern
 
-1. Öffne **Einstellungen** und klicke auf **Hotkey für „Clip speichern“**. Drücke die gewünschte Taste, zum Beispiel `F9` oder `Alt + C`.
-2. Wähle dort auch den **Speicherort** und die **Länge eines Clips**.
+1. Beim ersten Start öffnet sich das **Quick Setup**. Klicke dort auf **Hotkey für „Clip speichern“** und drücke die gewünschte Taste, zum Beispiel `F9` oder `Alt + C`. Wähle auch den **Speicherort**.
+2. In den **Einstellungen** kannst du alles später ändern, auch die **Länge eines Clips**.
 3. Schalte im Hauptfenster ein, was zu hören sein soll. Der Systemton mit dem Spielton ist am Anfang **aus**.
 4. Klicke auf **Replay starten** und spiele.
 5. Drücke nach einer guten Szene deine Taste. Das war's, der Puffer läuft weiter.
+
+Lieber alles am Stück? Klicke auf **Aufnahme starten** oder lege dafür einen eigenen Hotkey fest. Replay und normale Aufnahme gehen nicht gleichzeitig.
 
 > **Tipp:** Mit **Automatisch starten** in den Einstellungen läuft Chronon ab der nächsten Anmeldung im Hintergrund, und Replay ist sofort an. Du findest es dann als Symbol neben der Uhr. Beenden kannst du es dort per Rechtsklick. Replay startet dabei nur, wenn deine Grafikkarte den eingestellten Encoder kann oder du **Kodieren auf** selbst auf CPU gestellt hast.
 
 ## Clips ansehen, schneiden und teilen
 
-Klicke im Hauptfenster auf **Bibliothek**. Ein Klick auf einen Clip spielt ihn ab, ein Rechtsklick oder `⋯` zeigt alles, was du damit machen kannst.
+Klicke im Hauptfenster auf **Bibliothek**. Ein Klick auf einen Clip spielt ihn ab, ein Rechtsklick oder `⋯` zeigt alles, was du damit machen kannst. Mit dem Kreis oben links am Clip wählst du mehrere aus, um sie zusammen zu kopieren oder zu löschen.
 
 - **Umbenennen:** Im Player auf den Titel klicken.
 - **Schneiden:** Im Player auf „Schneiden“ klicken, Anfang und Ende ziehen und speichern. „Schnell“ geht sofort und ohne Qualitätsverlust, der Clip kann aber etwas früher beginnen.
@@ -127,7 +135,7 @@ Gib die Webhook-URL nicht weiter. Wer sie kennt, kann in den Channel schreiben. 
 | Encoder | AV1, H.264 oder H.265, siehe [Grafikkarte](#läuft-es-auf-meinem-pc) | AV1 |
 | Kodieren auf | GPU ist die Grafikkarte, CPU der Prozessor. Kann die Grafikkarte den Encoder nicht, übernimmt der Prozessor | GPU |
 | Länge eines Clips | So weit reicht Replay zurück | 1 Minute |
-| Hotkey | Taste für „Clip speichern“. Buchstaben und Zahlen nur mit Strg oder Alt | nicht belegt |
+| Hotkeys | Je eine Taste für „Clip speichern“ und „Aufnahme starten/stoppen“. Buchstaben und Zahlen nur mit Strg oder Alt | nicht belegt |
 | Automatisch starten | Mit Windows im Hintergrund starten | aus |
 | Speicherort | Ordner für deine Videos | dein Videoordner |
 
