@@ -6,29 +6,30 @@
 
 Chronon nimmt deine Spiele auf und speichert auf Tastendruck, was gerade passiert ist. Du spielst einfach weiter, der Clip liegt danach fertig in deiner Bibliothek. Dort kannst du ihn ansehen, schneiden und direkt an Discord schicken.
 
-### [⬇ Chronon 1.0.8 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
+### [⬇ Chronon 1.0.9 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
 
-Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
+Für Windows 11 (64 Bit), 86 MB, keine Installation nötig.
 
-![Hauptfenster von Chronon mit geöffneten Einstellungen](https://raw.githubusercontent.com/nonxRated/Chronon-Public/ba63027438bed4581eea926edfc7f647faabf187/hauptfenster.png)
+![Hauptfenster von Chronon mit geöffneten Einstellungen](hauptfenster.png)
 
-## Neu in Version 1.0.8
+## Neu in Version 1.0.9
 
 ### Neu
 
-- **Changelog in den Einstellungen:** Lies die vollständigen Änderungen aller Versionen direkt in Chronon, auch ohne Internet. „Fehler melden“ findest du jetzt unten rechts im Hauptfenster.
-- **Über 10.000 Spiele mehr erkannt:** Chronon bringt jetzt eine eigene Spieleliste mit. Damit erkennt der Spielmodus auch Spiele, die nicht über Steam laufen, zum Beispiel VALORANT, League of Legends, Fortnite und Overwatch. Fehlt deins trotzdem, wählst du es mit „Fenster“ aus.
-- **Nach Favoriten sortieren:** In der Bibliothek stellst du oben „Favoriten zuerst“ oder „Nur Favoriten“ ein. „Favoriten zuerst“ merkt sich Chronon.
+- **Marker in langen Aufnahmen:** Passiert etwas Gutes, drückst du deinen Hotkey für „Marker setzen“ oder den Knopf im Hauptfenster. In der Bibliothek siehst du die Stellen auf der Zeitleiste und springst per Klick oder mit `N` und `V` hin, auch beim Schneiden. Den Hotkey legst du in den Einstellungen fest.
+- **Warnung bei wenig Speicherplatz:** Chronon meldet sich bei einer Aufnahme rechtzeitig, bevor die Festplatte voll ist, und sagt, für wie viele Minuten der Platz noch reicht. Bei Replay siehst du, wie viele Clips noch passen.
+- **Live-Pegel in den Lautstärkereglern:** Bei Discord, Mikrofon und Systemton siehst du jetzt schon vor der Aufnahme, ob Ton ankommt und wie laut er ist. Der Pegel wächst und schrumpft mit dem Regler, und Gelb heißt: zu laut. Ist Spotify ausgeschaltet, zählt es auch im Pegel nicht mit.
+- **Push-to-Talk fürs Mikrofon:** Klicke neben „Mikrofon“ auf den Namen und wähle „Push-to-Talk“. Danach bist du nur zu hören, solange du deine Sprechtaste gedrückt hältst. Fast jede Taste geht, auch die seitlichen Maustasten, und im Spiel und in Discord funktioniert sie weiter.
 
 ### Verbessert
 
-- **Alle Neuerungen im Update-Fenster:** Du siehst alle Changelog-Einträge mit Überschriften und vollständigen Beschreibungen wie auf GitHub. Bei einer langen Liste kannst du bis zum letzten Eintrag scrollen.
-- **Favoriten sind besser geschützt:** Beim Löschen eines Favoriten fragt Chronon ein zweites Mal nach, auch wenn er in einer Auswahl aus mehreren Clips steckt.
-- **Neuer Stern:** Das Symbol für Favoriten passt jetzt zum Rest von Chronon.
+- **Weniger Prozessorlast mit NVIDIA:** Bei Aufnahme und Replay rechnet jetzt auch hier die Grafikkarte Farben und Bildgröße um, wie bisher schon bei AMD. Das lässt dem Spiel mehr vom Prozessor.
+- **Klarer Hinweis für NVIDIA-Karten:** Nimmt der Prozessor statt der Grafikkarte auf, nennt der Systemtest jetzt den nötigen Treiber: 610 oder neuer. Für die GTX 10 und ältere Karten gibt es ihn nicht, dort nimmt weiter der Prozessor auf.
 
 ### Behoben
 
-- **Roblox wird als Spiel erkannt:** Der eigenständige Roblox-Spielclient wird im Spielmodus auch ohne Eintrag in der Windows-Spieleliste erkannt.
+- **Aufnahme ohne Discord:** Der Schalter für Discord darf jetzt an bleiben, auch wenn Discord nicht läuft. Aufnahme und Replay starten ohne Fehlermeldung. Öffnest du Discord später, nimmt Chronon es automatisch dazu.
+- **Aufnahme ohne Mikrofon:** Ist kein Mikrofon angeschlossen, starten Aufnahme und Replay jetzt trotzdem. Bisher kam die Meldung „Core Audio error 0x80070490“. Steckst du später eins an, nimmt Chronon es automatisch dazu.
 
 [Alle Versionen ansehen](https://github.com/nonxRated/Chronon-Public/releases)
 
@@ -50,7 +51,8 @@ Für Windows 11 (64 Bit), 83 MB, keine Installation nötig.
 
 **Aufnehmen**
 - **Replay:** Chronon merkt sich ständig die letzten 30 Sekunden bis 5 Minuten. Ein Tastendruck macht daraus einen Clip.
-- **Normale Aufnahme:** Starten, spielen, stoppen. Die Länge ist nur durch deinen Speicherplatz begrenzt.
+- **Normale Aufnahme:** Starten, spielen, stoppen. Die Länge ist nur durch deinen Speicherplatz begrenzt. Wird er knapp, warnt Chronon rechtzeitig.
+- **Marker:** Halte in einer normalen Aufnahme gute Momente per Hotkey fest und springe später im Player direkt hin.
 - **Desktop, Spiel oder Fenster:** Du bestimmst, was im Video landet. Bei **Spiel** erkennt Chronon dein Spiel von selbst, egal ob von Steam, Epic, Riot oder Battle.net, zeigt dir „Spiel erkannt“ und nimmt nie deinen Bildschirm auf. **Desktop** nimmt einen ganzen Monitor auf, **Fenster** ein einzelnes Programm.
 - **Ton nach Wahl:** Discord, Mikrofon und Systemton lassen sich einzeln einschalten und von 0 bis 200 % regeln, auch während der Aufnahme. Du wählst dein Mikrofon aus und kannst Spotify weglassen, damit keine Musik im Clip landet.
 - **Kurze Meldungen im Spiel:** Ein Popup zeigt, dass der Clip gespeichert ist. In der Aufnahme ist es nicht zu sehen.
@@ -67,10 +69,12 @@ Du brauchst **Windows 11 (64 Bit)**. Was geht, hängt von der Grafikkarte ab:
 | Grafikkarte | Aufnahme und Replay | Passender Encoder |
 |---|---|---|
 | NVIDIA ab RTX 40, AMD Radeon ab RX 7000, Intel Arc | ✅ | AV1 |
-| Ältere Karten von NVIDIA, AMD und Intel | ✅ | H.264 |
-| Ohne passende Grafikkarte | ⚠️ der Prozessor nimmt auf | H.264 |
+| NVIDIA GTX 16, RTX 20 und RTX 30, ältere Karten von AMD und Intel | ✅ | H.264 |
+| NVIDIA GTX 10 und älter, oder ohne passende Grafikkarte | ⚠️ der Prozessor nimmt auf | H.264 |
 
 Beim ersten Start testet das Quick Setup deinen PC und stellt alles passend ein. Wiederholen kannst du das in den Einstellungen mit **Automatisch einstellen**, zum Beispiel nach dem Einbau einer neuen Grafikkarte. Intel ist neu dabei und noch nicht getestet. Bei Problemen hilft oft ein aktueller Grafiktreiber.
+
+**NVIDIA:** Die Aufnahme über die Grafikkarte braucht **Treiber 610 oder neuer**. Für die GTX 10 und ältere Karten (zum Beispiel GTX 1060 oder GTX 970) bietet NVIDIA ihn nicht an. Chronon läuft dort trotzdem, aber der Prozessor nimmt auf. Das kann in Spielen Leistung kosten.
 
 Womit gerade aufgenommen wird, steht während der Aufnahme unter der Zeit: **GPU** ist die Grafikkarte, **CPU** der Prozessor.
 
@@ -88,11 +92,11 @@ FFmpeg und .NET sind schon dabei. Für den Desktop legst du am besten eine Verkn
 1. Beim ersten Start öffnet sich das **Quick Setup**. Klicke dort auf **Hotkey für „Clip speichern“** und drücke die gewünschte Taste, zum Beispiel `F9` oder `Alt + C`. Wähle auch den **Speicherort**.
 2. In den **Einstellungen** kannst du alles später ändern, auch die **Länge eines Clips**.
 3. Wähle unter **Bild**, was aufgenommen wird: **Spiel** ist am Anfang an und passt meistens. Mit **Desktop** nimmst du einen ganzen Monitor auf, mit **Fenster** ein bestimmtes Programm. Es gilt immer nur eins davon.
-4. Schalte im Hauptfenster ein, was zu hören sein soll. Der Systemton mit dem Spielton ist am Anfang **aus**. Neben „Mikrofon“ wählst du dein Mikrofon, und mit **Spotify an/aus** neben „Systemton“ bestimmst du, ob deine Musik in den Clips landet.
+4. Schalte im Hauptfenster ein, was zu hören sein soll. Der Systemton mit dem Spielton ist am Anfang **aus**. Neben „Mikrofon“ wählst du dein Mikrofon und auf Wunsch **Push-to-Talk**. Dann bist du nur zu hören, solange du deine Sprechtaste hältst. Mit **Spotify an/aus** neben „Systemton“ bestimmst du, ob deine Musik in den Clips landet.
 5. Klicke auf **Replay starten** und spiele. Das Spiel muss noch nicht laufen, Replay wartet darauf. Minimierst du das Spiel, beginnt der Puffer danach von vorne.
 6. Drücke nach einer guten Szene deine Taste. Das war's, der Puffer läuft weiter.
 
-Lieber alles am Stück? Klicke auf **Aufnahme starten** oder lege dafür einen eigenen Hotkey fest. Replay und normale Aufnahme gehen nicht gleichzeitig.
+Lieber alles am Stück? Klicke auf **Aufnahme starten** oder lege dafür einen eigenen Hotkey fest. Mit dem Hotkey für **Marker setzen** oder dem Knopf im Hauptfenster merkst du dir dabei gute Stellen. Replay und normale Aufnahme gehen nicht gleichzeitig.
 
 > **Tipp:** Mit **Automatisch starten** in den Einstellungen läuft Chronon ab der nächsten Anmeldung im Hintergrund, und Replay ist sofort an. Du findest es dann als Symbol neben der Uhr. Beenden kannst du es dort per Rechtsklick. Replay startet dabei nur, wenn deine Grafikkarte den eingestellten Encoder kann oder du **Kodieren auf** selbst auf CPU gestellt hast.
 
@@ -100,6 +104,7 @@ Lieber alles am Stück? Klicke auf **Aufnahme starten** oder lege dafür einen e
 
 Klicke im Hauptfenster auf **Bibliothek**. Ein Klick auf einen Clip spielt ihn ab, ein Rechtsklick oder `⋯` zeigt alles, was du damit machen kannst. Mit dem Kreis oben links am Clip wählst du mehrere aus, um sie zusammen zu kopieren oder zu löschen. Der Stern oben rechts markiert einen Clip als Favorit. Oben in der Bibliothek zeigst du Favoriten zuerst oder nur sie an, und beim Löschen fragt Chronon bei ihnen zweimal nach.
 
+- **Marker:** Gelbe Striche auf der Zeitleiste zeigen die Stellen, die du bei der Aufnahme markiert hast. Ein Klick springt 5 Sekunden davor. Schneidest du das Video, kommen die Marker aus dem Ausschnitt mit.
 - **Umbenennen:** Im Player auf den Titel klicken.
 - **Schneiden:** Im Player auf „Schneiden“ klicken, Anfang und Ende ziehen und speichern. Für Discord, Mikrofon und Systemton gibt es je einen Regler, von stumm bis dreimal so laut. Dafür müssen bei der Aufnahme mindestens zwei davon an gewesen sein, sonst gibt es einen Regler für alles. „Schnell“ geht sofort und ohne Qualitätsverlust beim Bild, der Clip kann aber etwas früher beginnen.
 - **Kopieren:** Legt den Clip in die Zwischenablage. In Discord mit `Strg + V` einfügen, dann gilt das Upload-Limit deines eigenen Kontos.
@@ -121,6 +126,7 @@ Gib die Webhook-URL nicht weiter. Wer sie kennt, kann in den Channel schreiben. 
 |---|---|
 | `Leertaste` | Wiedergabe und Pause |
 | `←` / `→` | 5 Sekunden zurück oder vor, beim Schneiden 1 Sekunde |
+| `N` / `V` | Zum nächsten oder vorigen Marker |
 | `F` | Vollbild |
 | `M` | Ton aus |
 | `I` / `O` | Beim Schneiden: Anfang oder Ende auf das aktuelle Bild setzen |
@@ -136,12 +142,12 @@ Gib die Webhook-URL nicht weiter. Wer sie kennt, kann in den Channel schreiben. 
 | Encoder | AV1, H.264 oder H.265, siehe [Grafikkarte](#läuft-es-auf-meinem-pc) | AV1 |
 | Kodieren auf | GPU ist die Grafikkarte, CPU der Prozessor. Kann die Grafikkarte den Encoder nicht, übernimmt der Prozessor | GPU |
 | Länge eines Clips | So weit reicht Replay zurück | 1 Minute |
-| Hotkeys | Je eine Taste für „Clip speichern“ und „Aufnahme starten/stoppen“. Buchstaben und Zahlen nur mit Strg oder Alt | nicht belegt |
+| Hotkeys | Je eine Taste für „Clip speichern“, „Aufnahme starten/stoppen“ und „Marker setzen“. Buchstaben und Zahlen nur mit Strg oder Alt | nicht belegt |
 | Anzeige im Spiel | Kleines Schild „Chronon“ am linken Bildrand, solange aufgenommen wird: türkis bei Replay, rot bei einer Aufnahme. Im Video ist es nicht zu sehen | an |
 | Automatisch starten | Mit Windows im Hintergrund starten | aus |
 | Speicherort | Ordner für deine Videos | dein Videoordner |
 
-Bei 30 Mbit/s braucht eine Minute Video ungefähr 225 MB.
+Bei 30 Mbit/s braucht eine Minute Video ungefähr 225 MB. Eine normale Aufnahme braucht beim Speichern kurz doppelt so viel Platz.
 
 ## Updates
 
@@ -154,6 +160,7 @@ Von Hand suchen kannst du ganz unten in den Einstellungen. Jedes Update ist sign
 - Du brauchst kein Konto, und Chronon sammelt keine Nutzungsdaten.
 - Deine Clips bleiben auf deinem PC, bis du sie selbst teilst.
 - Chronon verbindet sich mit GitHub, um nach Updates zu suchen, und mit Discord, wenn du einen Channel hinzufügst oder einen Clip sendest.
+- Für die Pegelanzeige hört Chronon die eingeschalteten Tonquellen mit, solange das Hauptfenster offen ist, auch das Mikrofon. Gespeichert wird davon nichts.
 - Webhook-Links speichert Chronon verschlüsselt auf deinem PC.
 - Der Fehlerbericht wird nie von selbst verschickt. Du siehst ihn vorher und kannst alles ändern.
 
@@ -168,9 +175,15 @@ Meist fehlt die Visual-C++-Laufzeit von Microsoft. [Hier herunterladen](https://
 </details>
 
 <details>
+<summary><b>Push-to-Talk reagiert im Spiel nicht</b></summary>
+
+Läuft das Spiel als Administrator, kann Windows die Taste vor Chronon verbergen. Starte dann auch Chronon als Administrator. Ob die Taste ankommt, siehst du während der Aufnahme: Der kleine Knopf neben „Mikrofon“ leuchtet türkis, solange du sie hältst.
+</details>
+
+<details>
 <summary><b>Das Video ruckelt oder das Spiel wird langsam</b></summary>
 
-Klicke in den Einstellungen auf **Automatisch einstellen**. Steht bei der Aufnahme danach trotzdem **CPU** unter der Zeit, aktualisiere den Grafiktreiber. Sonst hilft es, Bitrate, Framerate oder Auflösung zu senken.
+Klicke in den Einstellungen auf **Automatisch einstellen**. Steht bei der Aufnahme danach trotzdem **CPU** unter der Zeit, aktualisiere den Grafiktreiber. NVIDIA-Karten brauchen Treiber 610 oder neuer, den es für die GTX 10 und ältere nicht gibt. Sonst hilft es, Bitrate, Framerate oder Auflösung zu senken.
 </details>
 
 <details>
