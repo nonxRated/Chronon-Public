@@ -6,26 +6,22 @@
 
 Chronon nimmt deine Spiele auf und speichert auf Tastendruck, was gerade passiert ist. Du spielst einfach weiter, der Clip liegt danach fertig in deiner Bibliothek. Dort kannst du ihn ansehen, schneiden und direkt an Discord schicken.
 
-### [⬇ Chronon 1.0.10 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
+### [⬇ Chronon 1.1.0 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
 
 Für Windows 11 (64 Bit), 86 MB, keine Installation nötig.
 
 ![Hauptfenster von Chronon mit geöffneten Einstellungen](https://raw.githubusercontent.com/nonxRated/Chronon-Public/d142912107772f64a673da47f1a87630005068ef/hauptfenster.png)
 
-## Neu in Version 1.0.10
-
-### Neu
-
-- **Screenshots per Hotkey:** Eine Taste speichert ein Bild von deinem Spiel, auch während Replay oder einer Aufnahme und ohne dass etwas laufen muss. Die Bilder liegen bei deinen Clips in der Bibliothek, wo du sie ansehen, kopieren und an Discord senden kannst. Die Taste legst du in den Einstellungen unter „Hotkeys“ fest, am Anfang ist sie frei.
-- **Spiele mit 120 FPS aufnehmen:** Aufnahme und Replay schaffen jetzt auch bei Spielen und Fenstern bis zu 120 FPS, bisher ging das nur beim ganzen Bildschirm. Schnelle Bewegungen wirken dadurch flüssiger. Umstellen kannst du es in den Einstellungen unter „Framerate“, am besten zusammen mit einer höheren Bitrate.
-- **Hotkey für Replay:** Eine Taste startet und stoppt Replay, auch mitten im Spiel. Ein Popup zeigt dir, ob es läuft oder warum es gerade nicht geht. Festlegen kannst du sie im Quick Setup oder in den Einstellungen, am Anfang ist sie frei. Hast du Replay selbst gestoppt, bleibt es aus, auch mit „Automatisch starten“.
+## Neu in Version 1.1.0
 
 ### Verbessert
 
-- **Weniger Prozessorlast mit AMD:** Bei Aufnahme und Replay bleibt das Bild jetzt komplett auf der Grafikkarte. Das lässt dem Spiel deutlich mehr vom Prozessor, und besonders mit 120 FPS gehen weniger Bilder verloren.
-- **Weniger Prozessorlast mit Intel:** Auch bei Intel-Grafik bleibt das Bild bei Aufnahme und Replay jetzt auf der Grafikkarte. Der Prozessor hat dadurch deutlich weniger zu tun, das hilft besonders auf Laptops.
-- **Übersichtlichere Einstellungen:** Alle Hotkeys haben jetzt eine eigene Seite. Klicke dafür in den Einstellungen auf „Hotkeys“, deine belegten Tasten siehst du dort schon auf der Karte. „Anzeige im Spiel“ ist jetzt ein richtiger Schalter.
-- **Hinweis, wenn Discord nicht läuft:** Ist Discord eingeschaltet, aber nicht geöffnet, steht jetzt „läuft nicht“ daneben. So merkst du vor der Aufnahme, dass deine Freunde nicht zu hören wären.
+- **Weniger Prozessorlast mit NVIDIA:** Auch bei NVIDIA-Karten bleibt das Bild bei Aufnahme und Replay jetzt auf der Grafikkarte. Der Prozessor hat dadurch deutlich weniger zu tun und kann sich um dein Spiel kümmern.
+- **Schneiden auf NVIDIA- und Intel-Grafik:** Clips schneidet jetzt auch dort die Grafikkarte statt des Prozessors. Das geht schneller, und der PC bleibt dabei flüssig.
+
+### Behoben
+
+- **Kein Ruckeln mehr nach kurzem Stillstand:** Stand das Bild kurz still, konnte ein Replay-Clip danach für etwa 0,1 Sekunden haken. Neue Clips laufen dort jetzt sauber weiter.
 
 [Alle Versionen ansehen](https://github.com/nonxRated/Chronon-Public/releases)
 
