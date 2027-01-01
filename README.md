@@ -6,29 +6,18 @@
 
 Chronon nimmt deine Spiele auf und speichert auf Tastendruck, was gerade passiert ist. Du spielst einfach weiter, der Clip liegt danach fertig in deiner Bibliothek. Dort kannst du ihn ansehen, schneiden und direkt an Discord schicken.
 
-### [⬇ Chronon 1.2.0 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
+### [⬇ Chronon 1.2.1 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
 
 Für Windows 11 (64 Bit), 86 MB, keine Installation nötig.
 
 ![Hauptfenster von Chronon mit geöffneten Einstellungen](https://raw.githubusercontent.com/nonxRated/Chronon-Public/d142912107772f64a673da47f1a87630005068ef/hauptfenster.png)
 
-## Neu in Version 1.2.0
+## Neu in Version 1.2.1
 
-### Neu
+### Verbessert
 
-- **Text und Bilder im Studio:** Lege Texte und eigene Bilder wie ein Logo über dein Video. Du ziehst sie im Vorschaubild an die richtige Stelle und bestimmst auf der Zeitleiste, von wann bis wann sie zu sehen sind. Schriftart, Farben, Kontur, Schatten oder Kasten, Größe, Drehung und Deckkraft lassen sich einstellen. Ordnest du deine Clips um, wandern Texte und Bilder mit ihrer Szene mit.
-- **Hintergrundmusik im Studio:** Lege ein Lied unter dein Video. Du bestimmst, ab wann es spielt, ab welcher Stelle im Lied es losgeht, wie laut es ist und ob es sanft ein- und ausgeblendet wird.
-- **Zeitlupe und Zeitraffer im Studio:** Spiele einzelne Clips von viermal langsamer bis viermal schneller ab. Die Tonhöhe bleibt dabei normal.
-- **Zoom und Blenden im Studio:** Vergrößere einen Ausschnitt deines Clips und lass Clips aus Schwarz ein- oder nach Schwarz ausblenden.
-- **Weich überblenden im Studio:** Lass einen Clip sanft in den nächsten übergehen, mit Bild und Ton. Du stellst nur ein, wie lange es dauert, und auf der Zeitleiste siehst du, wo sich die beiden Clips überlappen. Mit „Auf alle Clips“ gilt es für das ganze Projekt.
-- **Tempo und Blenden auf der Zeitleiste:** Für mehr Kontrolle fügst du Tempo und Blenden auch als Objekt in die Zeitleiste ein. So läuft nur ein Teil eines Clips langsamer oder schneller, und das Bild wird genau an der gewünschten Stelle schwarz. Du findest das unter „Effekte“ bei „Experten: auf der Zeitleiste“.
-- **Beschriftete Zeitleiste im Studio:** Links neben jeder Zeile steht jetzt, was sie enthält, zum Beispiel Video, Ton oder Text.
-- **Farben und Filter im Studio:** Rechts im Studio änderst du jetzt Helligkeit, Kontrast, Sättigung und Farbton eines Clips oder wählst einen von sieben fertigen Filtern wie „Kino“, „Retro“ oder Schwarzweiß. Das Ergebnis siehst du sofort, und das exportierte Video sieht genauso aus. Mit „Auf alle Clips“ gilt es für das ganze Projekt.
-
-### Behoben
-
-- **Leertaste im Studio:** Nach einem Klick auf „Teilen“ oder „Entfernen“ drückte die Leertaste denselben Knopf noch einmal. Jetzt startet und stoppt sie wieder die Wiedergabe.
-- **Hängende Vorschau im Studio:** Lädt ein Video in der Vorschau nicht, versucht es das Studio nach fünf Sekunden von selbst noch einmal und sagt Bescheid, wenn es länger dauert.
+- **Kleinere Videos aus dem Studio:** Exportierte Videos brauchen jetzt meist ein Fünftel bis ein Drittel weniger Platz und sehen praktisch genauso gut aus. Beim Exportieren wählst du zwischen „Originalqualität“ (wie bisher), „Standard“ und „Klein“ und siehst vorher, wie groß das Video ungefähr wird.
+- **Schneiden ohne Qualitätsverlust:** Geschnittene Clips sind jetzt sofort fertig und sehen genauso gut aus wie das Original. Dafür beginnen sie meist bis zu eine Sekunde früher als markiert. Muss der Anfang genau sitzen, setz beim Schneiden den Haken bei „Bildgenau“. Er ersetzt den bisherigen Haken „Schnell“.
 
 [Alle Versionen ansehen](https://github.com/nonxRated/Chronon-Public/releases)
 
@@ -111,8 +100,8 @@ Klicke im Hauptfenster auf **Bibliothek**. Ein Klick auf einen Clip spielt ihn a
 - **Screenshots:** Sie sind mit „Bild“ gekennzeichnet. Oben in der Bibliothek kannst du nur sie anzeigen, mit `←` und `→` blätterst du weiter.
 - **Marker:** Gelbe Striche auf der Zeitleiste zeigen die Stellen, die du bei der Aufnahme markiert hast. Ein Klick springt 5 Sekunden davor. Schneidest du das Video, kommen die Marker aus dem Ausschnitt mit.
 - **Umbenennen:** Im Player auf den Titel klicken.
-- **Schneiden:** Im Player auf „Schneiden“ klicken, Anfang und Ende ziehen und speichern. Für Discord, Mikrofon und Systemton gibt es je einen Regler, von stumm bis dreimal so laut. Dafür müssen bei der Aufnahme mindestens zwei davon an gewesen sein, sonst gibt es einen Regler für alles. „Schnell“ geht sofort und ohne Qualitätsverlust beim Bild, der Clip kann aber etwas früher beginnen.
-- **Hochformat für TikTok, Shorts und Reels:** Beim Schneiden „9:16“ ankreuzen und den Rahmen im Bild an die richtige Stelle ziehen. Der Clip wird in 1080 × 1920 gespeichert. „Schnell“ geht dabei nicht.
+- **Schneiden:** Im Player auf „Schneiden“ klicken, Anfang und Ende ziehen und speichern. Für Discord, Mikrofon und Systemton gibt es je einen Regler, von stumm bis dreimal so laut. Dafür müssen bei der Aufnahme mindestens zwei davon an gewesen sein, sonst gibt es einen Regler für alles. Der Clip ist sofort fertig und behält die volle Bildqualität, beginnt aber meist bis zu eine Sekunde früher als markiert. Mit „Bildgenau“ beginnt er genau an der Markierung, das Speichern dauert dann länger.
+- **Hochformat für TikTok, Shorts und Reels:** Beim Schneiden „9:16“ ankreuzen und den Rahmen im Bild an die richtige Stelle ziehen. Der Clip wird in 1080 × 1920 gespeichert. Das ist immer bildgenau und dauert deshalb etwas länger.
 - **Kopieren:** Legt den Clip in die Zwischenablage. In Discord mit `Strg + V` einfügen, dann gilt das Upload-Limit deines eigenen Kontos.
 - **Für Discord verkleinern:** Speichert eine Kopie mit 20, 50 oder 100 MB.
 - **Löschen:** Verschiebt den Clip in den Papierkorb.
@@ -125,7 +114,7 @@ Klicke im Hauptfenster auf **Bibliothek**. Ein Klick auf einen Clip spielt ihn a
 4. Rechts unter **Farben** stellst du Farben und Filter für den Clip ein, der gerade zu sehen ist. Ein Doppelklick auf einen Regler setzt ihn zurück, **Auf alle Clips** übernimmt alles für das ganze Projekt.
 5. Unter **Text & Bilder** legst du Texte und eigene Bilder über das Video. Zieh sie im Vorschaubild an die richtige Stelle und an den Ecken größer. Auf der Zeitleiste bestimmst du, wann sie zu sehen sind.
 6. Unter **Effekte** findest du Zeitlupe, Zeitraffer, Zoom und Übergänge für den Clip, der gerade zu sehen ist. Am Anfang und am Ende wählst du jeweils **Schwarz** oder **Überblenden**, dann geht ein Clip weich in den anderen über. Soll ein Tempo oder eine Blende nur an einer bestimmten Stelle gelten, füge sie unter „Experten: auf der Zeitleiste“ als Objekt ein. Unter **Musik** legst du ein Lied unter das ganze Video.
-7. **Exportieren** speichert alles als ein Video in deiner Bibliothek. Es ist so groß wie der erste Clip, andere bekommen wenn nötig schwarze Ränder.
+7. **Exportieren** speichert alles als ein Video in deiner Bibliothek. Mit „Originalqualität“, „Standard“ oder „Klein“ bestimmst du, wie viel Platz es braucht. Das Bild ist so groß wie beim ersten Clip, andere bekommen wenn nötig schwarze Ränder.
 
 Projekte speichern sich von selbst. Sie enthalten keine Kopien deiner Clips: Löschst du einen Clip, fehlt er auch im Projekt. Umbenennen in Chronon ist kein Problem.
 
