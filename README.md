@@ -6,33 +6,29 @@
 
 Chronon nimmt deine Spiele auf und speichert auf Tastendruck, was gerade passiert ist. Du spielst einfach weiter, der Clip liegt danach fertig in deiner Bibliothek. Dort kannst du ihn ansehen, schneiden und direkt an Discord schicken.
 
-### [⬇ Chronon 1.1.1 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
+### [⬇ Chronon 1.2.0 herunterladen](https://github.com/nonxRated/Chronon-Public/releases/latest/download/Chronon-Capture.zip)
 
 Für Windows 11 (64 Bit), 86 MB, keine Installation nötig.
 
 ![Hauptfenster von Chronon mit geöffneten Einstellungen](https://raw.githubusercontent.com/nonxRated/Chronon-Public/d142912107772f64a673da47f1a87630005068ef/hauptfenster.png)
 
-## Neu in Version 1.1.1
+## Neu in Version 1.2.0
 
 ### Neu
 
-- **Studio, mehrere Clips zu einem Video:** Wähle in der Bibliothek ein paar Clips aus und klicke auf „Ins Studio“. Dort ordnest, kürzt und teilst du sie auf einer Zeitleiste, siehst das Ergebnis sofort und exportierst alles als ein Video. Jeder Clip hat einen Lautstärkeregler, per Rechtsklick regelst du Discord, Mikrofon und Systemton einzeln. Projekte speichern sich von selbst, und deine Clips bleiben unverändert.
-- **Clips im Hochformat (9:16):** Beim Schneiden gibt es jetzt „9:16“ für TikTok, Shorts und Reels. Den Bildausschnitt verschiebst du direkt im Video. Der Clip wird in 1080 × 1920 gespeichert, das Original bleibt erhalten.
-- **Link zu GitHub:** Unten im Hauptfenster kommst du mit „GitHub“ direkt auf die Seite von Chronon, zum Beispiel für die Anleitung und neue Versionen.
+- **Text und Bilder im Studio:** Lege Texte und eigene Bilder wie ein Logo über dein Video. Du ziehst sie im Vorschaubild an die richtige Stelle und bestimmst auf der Zeitleiste, von wann bis wann sie zu sehen sind. Schriftart, Farben, Kontur, Schatten oder Kasten, Größe, Drehung und Deckkraft lassen sich einstellen. Ordnest du deine Clips um, wandern Texte und Bilder mit ihrer Szene mit.
+- **Hintergrundmusik im Studio:** Lege ein Lied unter dein Video. Du bestimmst, ab wann es spielt, ab welcher Stelle im Lied es losgeht, wie laut es ist und ob es sanft ein- und ausgeblendet wird.
+- **Zeitlupe und Zeitraffer im Studio:** Spiele einzelne Clips von viermal langsamer bis viermal schneller ab. Die Tonhöhe bleibt dabei normal.
+- **Zoom und Blenden im Studio:** Vergrößere einen Ausschnitt deines Clips und lass Clips aus Schwarz ein- oder nach Schwarz ausblenden.
+- **Weich überblenden im Studio:** Lass einen Clip sanft in den nächsten übergehen, mit Bild und Ton. Du stellst nur ein, wie lange es dauert, und auf der Zeitleiste siehst du, wo sich die beiden Clips überlappen. Mit „Auf alle Clips“ gilt es für das ganze Projekt.
+- **Tempo und Blenden auf der Zeitleiste:** Für mehr Kontrolle fügst du Tempo und Blenden auch als Objekt in die Zeitleiste ein. So läuft nur ein Teil eines Clips langsamer oder schneller, und das Bild wird genau an der gewünschten Stelle schwarz. Du findest das unter „Effekte“ bei „Experten: auf der Zeitleiste“.
+- **Beschriftete Zeitleiste im Studio:** Links neben jeder Zeile steht jetzt, was sie enthält, zum Beispiel Video, Ton oder Text.
+- **Farben und Filter im Studio:** Rechts im Studio änderst du jetzt Helligkeit, Kontrast, Sättigung und Farbton eines Clips oder wählst einen von sieben fertigen Filtern wie „Kino“, „Retro“ oder Schwarzweiß. Das Ergebnis siehst du sofort, und das exportierte Video sieht genauso aus. Mit „Auf alle Clips“ gilt es für das ganze Projekt.
 
 ### Behoben
 
-- **Weniger verlorene Bilder auf langsameren PCs:** Lief schon ein Spiel, konnte Chronon beim Start zu früh aufgeben, das Bild ganz auf der Grafikkarte zu lassen. Aufnahmen konnten dann stark ruckeln. Jetzt bekommt die Grafikkarte dafür mehr Zeit.
-- **Replay fängt sich nach einem schweren Start:** Ist der PC beim Start von Replay zu beschäftigt, zum Beispiel weil das Spiel noch lädt, probiert Chronon es in den ersten anderthalb Minuten bis zu dreimal erneut, das Bild ganz auf der Grafikkarte zu lassen. Klappt es, beginnt der Replay-Puffer einmal neu.
-- **Aufnahme auch ohne Bewegung:** Bewegte sich in einem Fenster gar nichts, brach die Aufnahme oft mit einer Fehlermeldung ab. Jetzt wird sie normal gespeichert.
-- **Kein fehlendes Ende mehr:** Stand das Bild in einem Fenster beim Stoppen still, fehlte manchmal die letzte halbe Sekunde davor. Jetzt ist alles im Video, und das Speichern beginnt schneller.
-- **Richtiges Bild nach dem Vergrößern:** Machst du ein Fenster während der Aufnahme größer, bleibt das Bild nicht mehr verkleinert und abgeschnitten stehen.
-- **Letzte Änderung fehlt nicht mehr im Clip:** Stand ein Fenster still und änderte sich nur kurz, zum Beispiel durch ein aufklappendes Menü, konnte das im Replay-Clip fehlen. Jetzt ist es dabei.
-- **Browser und ähnliche Programme:** Stand ein Fenster von Edge still, scheiterte die Aufnahme oft, oder das Stoppen dauerte mehrere Sekunden. Jetzt klappt beides, auch im Replay. Das sollte auch für andere Programme mit derselben Technik gelten, zum Beispiel Chrome und Discord.
-- **Neuer Versuch nach Grafikfehlern:** Bricht die Aufnahme wegen der Grafikkarte ab, zum Beispiel nach einem Neustart des Treibers, prüft Chronon beim nächsten Start neu, welcher Weg funktioniert. Bisher konnte derselbe Fehler immer wieder kommen, bis man Chronon neu startete.
-- **Einstellungen gehen nicht mehr verloren:** Stürzte der PC genau beim Speichern ab, konnten Hotkeys, Speicherort und Discord-Channels auf einmal weg sein. Chronon speichert sie jetzt sicher. Ist doch einmal ein Wert beschädigt, wird nur dieser zurückgesetzt.
-- **Energiesparmodus:** Geht der PC schlafen, wird eine laufende Aufnahme vorher beendet und gespeichert. Replay startet nach dem Aufwachen immer neu, bisher nur mit „Automatisch starten“.
-- **Keine Reste nach einem Absturz:** Halbfertige Videos, die nach einem Absturz liegen blieben, räumt Chronon beim nächsten Start weg.
+- **Leertaste im Studio:** Nach einem Klick auf „Teilen“ oder „Entfernen“ drückte die Leertaste denselben Knopf noch einmal. Jetzt startet und stoppt sie wieder die Wiedergabe.
+- **Hängende Vorschau im Studio:** Lädt ein Video in der Vorschau nicht, versucht es das Studio nach fünf Sekunden von selbst noch einmal und sagt Bescheid, wenn es länger dauert.
 
 [Alle Versionen ansehen](https://github.com/nonxRated/Chronon-Public/releases)
 
@@ -65,7 +61,7 @@ Für Windows 11 (64 Bit), 86 MB, keine Installation nötig.
 - **Bibliothek:** Alle Clips und Screenshots nach Tagen sortiert, mit Vorschaubild, Suche und Filter nach Spiel. Deine besten markierst du mit einem Stern.
 - **Schneiden:** Anfang und Ende ziehen, Discord, Mikrofon und Systemton einzeln lauter oder leiser stellen, speichern. Das Original bleibt erhalten.
 - **Hochformat (9:16):** Clips für TikTok, Shorts und Reels speichern, den Bildausschnitt wählst du selbst.
-- **Studio:** Mehrere Clips auf einer Zeitleiste ordnen, kürzen, teilen und als ein Video exportieren.
+- **Studio:** Mehrere Clips auf einer Zeitleiste ordnen, kürzen, teilen, mit Farben, Effekten, Texten, Bildern und Musik gestalten und als ein Video exportieren.
 - **An Discord senden:** Clips mit einem Klick in einen Channel posten. Zu große Clips verkleinert Chronon vorher selbst.
 
 ## Läuft es auf meinem PC?
@@ -126,7 +122,10 @@ Klicke im Hauptfenster auf **Bibliothek**. Ein Klick auf einen Clip spielt ihn a
 1. In der Bibliothek Clips auswählen und auf **Ins Studio** klicken. Der Knopf **Studio** oben öffnet dein letztes Projekt.
 2. Clips auf der Zeitleiste an die richtige Stelle ziehen, an den Kanten kürzen und mit **Teilen** an der Abspielposition trennen. `Strg + Z` macht alles rückgängig.
 3. Unter jedem Clip stellst du seine Lautstärke ein. Per Rechtsklick oder `⋯` regelst du Discord, Mikrofon und Systemton einzeln, wenn sie einzeln aufgenommen wurden.
-4. **Exportieren** speichert alles als ein Video in deiner Bibliothek. Es ist so groß wie der erste Clip, andere bekommen wenn nötig schwarze Ränder.
+4. Rechts unter **Farben** stellst du Farben und Filter für den Clip ein, der gerade zu sehen ist. Ein Doppelklick auf einen Regler setzt ihn zurück, **Auf alle Clips** übernimmt alles für das ganze Projekt.
+5. Unter **Text & Bilder** legst du Texte und eigene Bilder über das Video. Zieh sie im Vorschaubild an die richtige Stelle und an den Ecken größer. Auf der Zeitleiste bestimmst du, wann sie zu sehen sind.
+6. Unter **Effekte** findest du Zeitlupe, Zeitraffer, Zoom und Übergänge für den Clip, der gerade zu sehen ist. Am Anfang und am Ende wählst du jeweils **Schwarz** oder **Überblenden**, dann geht ein Clip weich in den anderen über. Soll ein Tempo oder eine Blende nur an einer bestimmten Stelle gelten, füge sie unter „Experten: auf der Zeitleiste“ als Objekt ein. Unter **Musik** legst du ein Lied unter das ganze Video.
+7. **Exportieren** speichert alles als ein Video in deiner Bibliothek. Es ist so groß wie der erste Clip, andere bekommen wenn nötig schwarze Ränder.
 
 Projekte speichern sich von selbst. Sie enthalten keine Kopien deiner Clips: Löschst du einen Clip, fehlt er auch im Projekt. Umbenennen in Chronon ist kein Problem.
 
